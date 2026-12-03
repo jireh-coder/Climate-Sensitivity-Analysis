@@ -1,46 +1,60 @@
 Climate Sensitivity Data Analysis
 
-Project Overview
+About the Project
 
-This project focuses on analysing climate sensitivity data using Python. It involves data inspection, cleaning, exploratory data analysis (EDA), and data visualization.
+This project is about exploring climate sensitivity data using Python and building machine learning models to make predictions from the data.
+
+I worked on understanding the dataset, cleaning it, creating visualisations, identifying patterns and testing different machine learning models.
 
 Dataset
 
-The dataset contains 3,146 records and 13 columns, including demographic information, geographical locations, temperature measurements, precipitation, and climate sensitivity.
+The dataset contains 3,146 records and 13 original columns. It includes information such as age, gender, location, temperature, precipitation and climate sensitivity.
 
-Tools and Libraries
+I also created a new column called temperature_range using the maximum and minimum temperature values.
+
+Tools Used
 
 * Python
 * Pandas
 * NumPy
 * Matplotlib
 * Seaborn
+* Scikit-learn
 * Google Colab
 
-Data Cleaning
+What I Did
 
-The cleaning process included:
+* Checked the dataset and its column types.
+* Checked for missing values and duplicates.
+* Cleaned text columns and converted the date column to datetime.
+* Created charts to understand the data.
+* Looked at patterns in age, gender, location and temperature.
+* Created a new feature called temperature_range.
+* Prepared the data for machine learning.
+* Trained and tested Logistic Regression and Random Forest models.
+* Used GridSearchCV to tune the Random Forest model.
+* Compared the models using accuracy, precision, recall and F1-score.
 
-* Inspecting the dataset.
-* Checking for missing values.
-* Checking for duplicate records.
-* Removing unnecessary spaces from text columns.
-* Converting the deathdate column into datetime format.
+Model Results
 
-Data Visualization
+Model	Accuracy	F1-score
+Logistic Regression	73.65%	81.47%
+Random Forest	69.84%	78.31%
+Optimised Random Forest	71.11%	79.96%
 
-The project includes:
+Logistic Regression gave the best overall results based on accuracy and F1-score.
 
-1. Climate sensitivity distribution.
-2. Gender distribution.
-3. Age distribution.
-4. Geographical zone distribution.
-5. Correlation heatmap.
-6. Average temperature distribution.
+What I Found
+
+Age was the most important feature in the Random Forest model, followed by precipitation and temperature-related features.
+
+The models were also better at identifying climate-sensitive records than non-climate-sensitive records.
+
+These results show patterns in the dataset, but they do not prove that climate conditions caused the outcomes.
 
 Project Notebook
 
-The complete analysis is available in Climate_Sensitivity_Analysis.ipynb.
+The full code, analysis, charts and model results can be found in Climate_Sensitivity_Analysis.ipynb.
 
 Author
 
