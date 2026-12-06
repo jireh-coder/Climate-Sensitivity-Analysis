@@ -1,4 +1,5 @@
-Climate Sensitivity Data Analysis
+CLIMATE RISK AND HEALTH PREDICTION
+Climate Sensitivity Data Science project
 
 About the Project
 
@@ -55,7 +56,10 @@ These results show patterns in the dataset, but they do not prove that climate c
 Project Notebook
 
 The full code, analysis, charts and model results can be found in Climate_Sensitivity_Analysis.ipynb.
+GROUP 134 PROJECT
 
 Author
 
 Jireh
+Contributor,
+SALAM QULZUM OMODOLAPO
