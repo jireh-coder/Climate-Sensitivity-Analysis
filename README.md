@@ -58,8 +58,6 @@ Project Notebook
 The full code, analysis, charts and model results can be found in Climate_Sensitivity_Analysis.ipynb.
 GROUP 134 PROJECT
 
-Author
+Author: Felix Jireh Favour 
+Contributor: Salam Qulzum Omodolapo
 
-Jireh
-Contributor,
-SALAM QULZUM OMODOLAPO
